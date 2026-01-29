@@ -1,0 +1,13 @@
+*   ce83228 Initial commit / Add .gitignore
+|\  
+| * f8534ab Initial commit
+* 9bd1d46 Add .gitignore file
+*   d1cc7fe Resolved merge conflict
+|\  
+| * ff3c2c1 Updated conflict_file.txt in branch A
+* | 4718a12 Updated conflict_file.txt in branch B
+|/  
+* 9d45d3e Initial commit
+| * 4f1f890 add comment
+|/  
+* 6139343 Tutorial 1
